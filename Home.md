@@ -1,5 +1,9 @@
 ####  Lens 让开发更方便  
 #### 1. 更新记录  
+* 1.2.4 #
+  + new : UI 改版。
+  + bug fix.
+
 * 1.2.3 #
   + new: 视图拾取交互优化，多次点击切换到同位置下一视图。
   + bug fix。
@@ -20,8 +24,8 @@
 1. 为项目添加Lens SDK 依赖
 ```Groovy
 dependencies {
-    debugImplementation 'com.iqiyi.lens:lens:1.1.0'
-    releaseImplementation 'com.iqiyi.lens:lens-no-op:1.1.0'
+    debugImplementation 'com.iqiyi.lens:lens:1.2.4'
+    releaseImplementation 'com.iqiyi.lens:lens-no-op:1.2.4'
 }
 ```
 2. 在项目中初始化Lens。 
